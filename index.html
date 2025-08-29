@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CET138 · Full Stack Development ePortfolio</title>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h2>CET138 Portfolio</h2>
+    <ul>
+      <li><a href="#overview">Full Stack</a></li>
+      <li><a href="#html">HTML</a></li>
+      <li><a href="#css">CSS</a></li>
+      <li><a href="#bootstrap">Bootstrap</a></li>
+      <li><a href="#javascript">JavaScript</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header id="top">
+    <h1>Full Stack Development ePortfolio</h1>
+    <p>A compact, hands-on tour through five pillars: <strong>Full Stack fundamentals, HTML, CSS, Bootstrap, and JavaScript</strong> — with short explanations and examples.</p>
+    <a href="#overview">Start Exploring</a>
+  </header>
+
+  <!-- Section: Full Stack -->
+  <section id="overview">
+    <h2>What is Full Stack Development?</h2>
+    <p>Full stack developers work across the entire web application: the <strong>front end</strong>, the <strong>back end</strong>, and the <strong>database</strong>. Many teams also include <strong>DevOps</strong>.</p>
+    <ul>
+      <li><strong>Front-End:</strong> HTML builds structure, CSS styles it, and JavaScript adds behavior.</li>
+      <li><strong>Back-End:</strong> Handles requests, authentication, and business rules.</li>
+      <li><strong>Database:</strong> Persists data.</li>
+      <li><strong>DevOps:</strong> Deployment and CI/CD.</li>
+    </ul>
+    <p><em>Tip: Start with the front end, then learn a back-end runtime and a database. Build a tiny project that touches all three.</em></p>
+  </section>
+
+  <!-- Section: HTML -->
+  <section id="html">
+    <h2>HTML: Structure of the Web</h2>
+    <p>HTML organizes content with headings, paragraphs, links, images, and lists.</p>
+    <pre>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Sample Article</title>
+  </head>
+  <body>
+    <header><h1>My Article</h1></header>
+    <main>
+      <h2>Intro</h2>
+      <p>This is a short paragraph with a <a href="#">link</a>.</p>
+    </main>
+    <footer>© 2025</footer>
+  </body>
+</html>
+    </pre>
+    <h3>Rendered Example</h3>
+    <article>
+      <h4>My Article</h4>
+      <p>This is a short paragraph with a <a href="#">link</a>.</p>
+    </article>
+  </section>
+
+  <!-- Section: CSS -->
+  <section id="css">
+    <h2>CSS: Presentation & Layout</h2>
+    <p>CSS controls colors, typography, spacing, and layout.</p>
+    <pre>
+/* Basic CSS */
+body { font-family: sans-serif; }
+.article-title { color: blue; }
+.card-demo { border: 1px solid gray; padding: 1rem; }
+    </pre>
+    <h3>Styled Example (concept)</h3>
+    <div>
+      <h4 class="article-title">A Styled Card</h4>
+      <p>Hover me to see a subtle elevation effect (if CSS applied).</p>
+    </div>
+  </section>
+
+  <!-- Section: Bootstrap -->
+  <section id="bootstrap">
+    <h2>Bootstrap: Rapid UI Components</h2>
+    <p>Bootstrap is a CSS framework with responsive components and utilities.</p>
+    <pre>
+<div class="row">
+  <div class="col">
+    <div class="card">
+      <img src="https://picsum.photos/400/240" alt="">
+      <div>
+        <h5>Card Title</h5>
+        <p>Quick content using Bootstrap cards.</p>
+      </div>
+    </div>
+  </div>
+</div>
+    </pre>
+    <h3>Example Cards</h3>
+    <div>
+      <h4>Alpha</h4>
+      <p>Responsive column using Bootstrap grid classes.</p>
+      <img src="https://picsum.photos/seed/a/400/240" alt="">
+    </div>
+    <div>
+      <h4>Bravo</h4>
+      <p>Cards stack on small screens, align in a grid on larger screens.</p>
+      <img src="https://picsum.photos/seed/b/400/240" alt="">
+    </div>
+    <div>
+      <h4>Charlie</h4>
+      <p>Utilities help control spacing, borders, and more.</p>
+      <img src="https://picsum.photos/seed/c/400/240" alt="">
+    </div>
+  </section>
+
+  <!-- Section: JavaScript -->
+  <section id="javascript">
+    <h2>JavaScript: Behavior & Interactivity</h2>
+    <p>JavaScript lets pages react to input, fetch data, and update the DOM without reloading.</p>
+    <pre>
+// Counter
+const countEl = document.getElementById('count');
+document.getElementById('inc').addEventListener('click', () => {
+  countEl.textContent = Number(countEl.textContent) + 1;
+});
+
+// Simple email validation
+const email = document.getElementById('email');
+const hint = document.getElementById('email-hint');
+email.addEventListener('input', () => {
+  const ok = /.+@.+\..+/.test(email.value);
+  hint.textContent = ok ? 'Looks good!' : 'Enter a valid email';
+});
+    </pre>
+    <h3>Demo (non-functional in pure HTML)</h3>
+    <button>Increment</button>
+    <span>Count: 0</span>
+    <div>
+      <label>Email</label>
+      <input type="email" placeholder="you@example.com">
+      <small>Type an email address…</small>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h5>CET138 Full Stack Development ePortfolio</h5>
+    <p>Built with HTML.<br>© 2025 Sagil Nepal. All rights reserved.
+
+    </p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+</body>
+</html>
